@@ -54,3 +54,4 @@ I have listed some of the interesting python related topics and programs that I 
 29. [Caeser Cipher](https://github.com/Damsith-LK/Beginners-Python-Projects/blob/main/Caeser%20Cipher.py) - [Damsith Wijekoon](https://github.com/Damsith-LK)
 30. [DNA Sequence Analysis](https://github.com/Aishanipach/Beginners-Python-Programs/tree/main/DNA_Sequence_Analysis) - [Amelia Lauth](https://github.com/alauth22)
 31. [Heap Sort](https://github.com/musaibbatghar/Beginners-Python-Projects/blob/main/Heap_Sort.py) - [Musaib Batghar](https://github.com/musaibbatghar)
+32. [Binary Sum] - Arham Kajani
